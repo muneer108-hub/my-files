@@ -1,0 +1,1 @@
+const r=require("express").Router();const c=require("../controllers/taskController");r.get("/",c.getTasks);r.post("/",c.addTask);r.put("/:id",c.updateTask);r.delete("/:id",c.deleteTask);module.exports=r;
